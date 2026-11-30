@@ -11,7 +11,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Athithya Caterers — Delicious Catering for Every Celebration" },
-      { name: "description", content: "Customize your menu and instantly calculate your per-plate cost. Weddings, receptions, corporate events." },
+      { name: "description", content: "Customize your  menu and instantly calculate your per-plate cost. Weddings, receptions, corporate events." },
     ],
   }),
   component: HomePage,
